@@ -7,14 +7,17 @@ tipo de alertas(1: puerta abierta
                 3: proximidad)
 **URI's**
 
-unidad/propietario/inmueble/alerta
+unidadResidencial/hitorico/propietario/inmueble/
+
+unidadResidencial/tipoAlerta/propietario/inmueble/
+
+**historico:** si el dato que estamos obteniendo es solo historico (apertura de puerta) y no tiene relación con las alertas
+
+**tipoAlerta:** si ya sabemos que no es un dato historico el tipo de alerta puede ser alta o media
+  unidadResidencial/alta/propietario/inmueble/
+  unidadResidencial/media/propietario/inmueble/
 
 **Filtros**
-Seguridad: unidad/+ <\br>
-Propietario: unidad/propietario/+
 
-
-
-
-Las URIs se realizaran de la siguente manera:
-En primer lugar se tendrá el numero del piso al que pertenece, ejemplo: "piso1".Luego 
+Seguridad: unidadResidencial/alta/+ (permite a la seguridad ver todas las alertas altas en la unidad residencial en la cual estan)
+Propietario: unidadResidencial/hitorico/propietario/+ (permite al propietario ver el comportamiento de sus inmuebles historico)
