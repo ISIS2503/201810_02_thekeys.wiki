@@ -10,7 +10,7 @@ tipo de alertas(1: puerta abierta
 unidad/propietario/inmueble/alerta
 
 **Filtros**
-Seguridad: unidad/+ < \br>
+Seguridad: unidad/+ <\br>
 Propietario: unidad/propietario/+
 
 
