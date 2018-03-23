@@ -1,0 +1,4 @@
+-conjunto
+     -inmueble
+         -cerradura (atributo)
+         -Alarma
